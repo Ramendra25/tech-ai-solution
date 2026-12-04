@@ -1,0 +1,42 @@
+{
+  "name": "Tech AI Solution",
+  "short": "Tech AI",
+  "tagline": "AI Prompts, Games, Tools & Tech News",
+  "description": "Free AI prompts, game tips, useful online tools and easy tech news. Copy-paste prompts and practical guides for students, gamers and creators.",
+  "email": "ramyashsolution.ai@gmail.com",
+  "telegram": "https://t.me/Tech_AI_Solution",
+  "youtube": "https://www.youtube.com/@Cartoonn-dekho",
+  "author": "Tech AI Solution",
+  "siteUrl": "",
+  "legalUpdated": "2026-12-04",
+  "categories": [
+    {
+      "key": "prompt",
+      "name": "Prompt",
+      "emoji": "✨",
+      "title": "Free AI Prompts for ChatGPT & Images",
+      "desc": "Copy-paste AI prompts for study, work, content creation and image generation, plus guides that teach you to write better prompts."
+    },
+    {
+      "key": "game",
+      "name": "Game",
+      "emoji": "🎮",
+      "title": "Game Tips, Guides & Free Game Picks",
+      "desc": "Gaming tips, beginner guides, free game picks and smart buying advice for mobile, PC and console players."
+    },
+    {
+      "key": "news",
+      "name": "News",
+      "emoji": "📰",
+      "title": "Tech, AI & Gaming News Explained",
+      "desc": "Clear tech, AI and gaming news explainers that help you understand what matters, without the hype."
+    },
+    {
+      "key": "tools",
+      "name": "Tools",
+      "emoji": "🧰",
+      "title": "Best AI & Online Tools Guides",
+      "desc": "Honest guides to useful AI and online tools that save time, with simple checklists to pick the right one for you."
+    }
+  ]
+}

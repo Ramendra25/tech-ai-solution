@@ -1,0 +1,15 @@
+{
+  "slug": "how-to-write-ai-image-prompts",
+  "category": "prompt",
+  "emoji": "🎨",
+  "date": "2026-11-28",
+  "title": "How to Write Better AI Image Prompts: 5-Part Formula",
+  "description": "A beginner-friendly 5-part formula for writing AI image prompts that give sharper, more creative results, with ready examples you can copy today.",
+  "tags": [
+    "image prompts",
+    "AI art",
+    "prompt formula",
+    "beginners"
+  ],
+  "body": "\n<p>If your AI images look flat or random, the problem is usually the prompt, not the tool. Most image generators respond best to clear, structured descriptions. The good news is that you can learn a repeatable formula in five minutes.</p>\n<p>Think of a prompt as a short brief you would give to a photographer or an illustrator. The more specific the brief, the closer the result will be to what you imagined.</p>\n<h2>The 5-part formula</h2>\n<ol>\n<li><strong>Subject:</strong> who or what is in the picture (a red fox, a street vendor, a futuristic bike).</li>\n<li><strong>Setting:</strong> where it happens (misty forest, neon-lit market, empty desert road).</li>\n<li><strong>Style:</strong> the look you want (watercolor, 3D render, cinematic photo, flat vector).</li>\n<li><strong>Lighting and mood:</strong> golden hour, soft studio light, calm, cheerful, dramatic shadows.</li>\n<li><strong>Camera or detail:</strong> close-up, wide shot, shallow depth of field, high detail.</li>\n</ol>\n<h2>Example: from weak to strong</h2>\n<p><strong>Weak prompt:</strong> \"a fox in a forest.\"</p>\n<div class=\"prompt-box\"><span class=\"label\">Strong prompt</span><pre>A red fox standing in a misty pine forest at sunrise, soft golden light through the trees, cinematic photo style, shallow depth of field, calm and magical mood, highly detailed fur, wide shot</pre></div>\n<h2>Three more prompts to try</h2>\n<div class=\"prompt-box\"><span class=\"label\">Logo idea</span><pre>Minimal flat vector logo of a rocket made from a paper plane, purple and cyan gradient, clean white background, modern tech brand style</pre></div>\n<div class=\"prompt-box\"><span class=\"label\">Product photo</span><pre>Studio product photo of a matte black wireless headphone on a pastel pink background, soft shadow, top-down angle, sharp focus, advertising style</pre></div>\n<div class=\"prompt-box\"><span class=\"label\">Fantasy scene</span><pre>A floating island with a glowing waterfall at dusk, fantasy concept art, rich colours, dramatic clouds, wide cinematic composition</pre></div>\n<div class=\"tip\"><strong>Pro tip:</strong> change only one part of the prompt at a time. That way you learn exactly which words change the picture.</div>\n<h2>Common mistakes to avoid</h2>\n<ul>\n<li>Writing a very long prompt with conflicting styles (for example \"photo\" and \"cartoon\" together).</li>\n<li>Skipping lighting, which has the biggest effect on mood.</li>\n<li>Asking for real people or copyrighted characters. Use original ideas instead.</li>\n</ul>\n<p>Keep a small notebook of prompts that worked. After a week you will have your own personal formula, and your results will improve quickly.</p>"
+}

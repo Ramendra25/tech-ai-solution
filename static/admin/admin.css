@@ -1,0 +1,49 @@
+/* Admin page styles (builds on /assets/style.css tokens) */
+body.adm{padding-bottom:0;background:var(--bg)}
+.a-bar{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--border)}
+.a-bar .in{display:flex;align-items:center;gap:.6rem;min-height:60px;width:min(100% - 1.2rem,980px);margin-inline:auto}
+.a-bar h1{font-size:1.05rem;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.a-main{width:min(100% - 1.2rem,980px);margin:1rem auto 4rem}
+.a-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:1.1rem;margin-bottom:1rem}
+.a-card h2{font-size:1.2rem;margin-bottom:.4rem}
+.a-muted{color:var(--muted);font-size:.9rem}
+.a-field{display:grid;gap:.35rem;margin-top:.9rem}
+.a-field label{font-weight:700;font-size:.88rem}
+.a-field input,.a-field select,.a-field textarea{width:100%;min-height:46px;padding:.65rem .85rem;border-radius:12px;border:1px solid var(--border);background:var(--surface2);color:var(--text);font:inherit;font-size:16px}
+.a-field textarea{min-height:120px;resize:vertical;line-height:1.5}
+.a-field input:focus,.a-field select:focus,.a-field textarea:focus{outline:none;border-color:var(--accent)}
+.a-row{display:grid;gap:.8rem;grid-template-columns:1fr}
+.a-hint{font-size:.8rem;color:var(--muted)}
+.a-hint.ok{color:#22c55e}.a-hint.warn{color:#f59e0b}.a-hint.bad{color:#ef4444}
+.a-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn-danger{background:#ef4444;color:#fff}
+.a-help{margin-top:1rem;font-size:.9rem}
+.a-help summary{cursor:pointer;font-weight:700;color:var(--accent)}
+.a-help ol{margin:.6rem 0 0 1.2rem;display:grid;gap:.35rem}
+.a-help code{background:var(--surface2);padding:.1rem .4rem;border-radius:6px;font-size:.85em}
+.a-list{display:grid;gap:.6rem}
+.a-item{display:flex;gap:.8rem;align-items:center;width:100%;text-align:left;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:14px;padding:.8rem .9rem;cursor:pointer;min-height:64px}
+.a-item:hover{border-color:var(--accent)}
+.a-item .em{flex:0 0 44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.4rem;background:linear-gradient(135deg,var(--c1),var(--c2))}
+.a-item strong{display:block;line-height:1.3;font-size:.96rem}
+.a-item small{color:var(--muted)}
+.tag-draft{display:inline-block;margin-left:.4rem;padding:.05rem .5rem;border-radius:999px;background:#f59e0b;color:#1a1200;font-size:.7rem;font-weight:800;vertical-align:middle}
+.a-tabs{display:flex;gap:.4rem;margin-top:1rem}
+.a-tabs button{flex:1;min-height:44px;border-radius:12px;border:1px solid var(--border);background:var(--surface2);color:var(--text);font-weight:700;cursor:pointer}
+.a-tabs button.on{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border-color:transparent}
+.a-tools{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.9rem}
+.a-tools button{min-height:40px;padding:.3rem .8rem;border-radius:10px;border:1px solid var(--border);background:var(--surface2);color:var(--text);font-weight:700;font-size:.82rem;cursor:pointer}
+.a-tools button:hover{border-color:var(--accent)}
+#body{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:14px;min-height:320px;line-height:1.55}
+.a-preview{margin-top:.9rem;padding:1rem;border:1px solid var(--border);border-radius:14px;background:var(--surface)}
+.a-cover{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap}
+.a-cover img{width:120px;height:68px;object-fit:cover;border-radius:10px;border:1px solid var(--border)}
+.a-check{display:flex;gap:.6rem;align-items:center;min-height:44px;font-weight:600}
+.a-check input{width:22px;height:22px;min-height:0}
+#toast{position:fixed;left:50%;bottom:1.2rem;transform:translateX(-50%);max-width:92vw;z-index:400;padding:.8rem 1.2rem;border-radius:14px;background:#111827;color:#fff;font-weight:600;box-shadow:var(--shadow);display:none;text-align:center}
+#toast.show{display:block}
+#toast.err{background:#b91c1c}
+#toast.ok{background:#047857}
+.a-spin{display:inline-block;width:16px;height:16px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:spin .7s linear infinite;vertical-align:-3px}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (min-width:700px){.a-row.two{grid-template-columns:1fr 1fr}.a-row.three{grid-template-columns:1fr 1fr 1fr}.a-card{padding:1.4rem}}
