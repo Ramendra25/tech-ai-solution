@@ -4,9 +4,12 @@
   "category": "news",
   "emoji": "",
   "date": "2026-12-06",
-  "description": "Hello Guys, I am Ramendra",
-  "tags": [],
+  "description": "Hello Guys, I am Ramendra, and the I am at Sagar Dalbati",
+  "tags": [
+    "Sagar Dalbati"
+  ],
   "image": "/uploads/ramendra-rao-mxasi8mm.webp",
   "draft": false,
-  "body": "<strong>I am Ramendra</strong>"
+  "body": "\n<img src=\"/uploads/ramendra-rao-mxasquah.webp\" alt=\"Sagar Dalbati\" width=\"900\" height=\"1600\" loading=\"lazy\">\n<strong>I am Ramendra</strong>",
+  "updated": "2026-12-06"
 }
