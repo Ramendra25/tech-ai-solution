@@ -41,8 +41,9 @@ h1,h2,h3,h4{line-height:1.22;letter-spacing:-.01em}
 .nav{display:flex;align-items:center;gap:.6rem;height:var(--hh)}
 .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.08rem;white-space:nowrap}
 .logo-mark{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:0 6px 18px var(--glow)}
+.logo-img{height:36px;width:auto;max-width:130px;border-radius:9px;object-fit:contain}
 .logo b{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.menu{display:none;margin-left:auto;align-items:center;gap:.2rem}
+.menu{display:none;margin-left:auto;align-items:center;gap:.2rem;overflow-x:auto;scrollbar-width:none}
 .menu a{padding:.5rem .9rem;border-radius:999px;font-weight:600;font-size:.94rem;color:var(--muted);transition:background .15s,color .15s}
 .menu a:hover,.menu a.active{color:var(--text);background:var(--surface2)}
 .nav-tools{display:flex;gap:.45rem;margin-left:auto}
@@ -54,7 +55,7 @@ h1,h2,h3,h4{line-height:1.22;letter-spacing:-.01em}
 .drawer .btns{display:grid;gap:.6rem;margin-top:1.2rem}
 
 /* bottom nav (mobile) */
-.bnav{position:fixed;left:0;right:0;bottom:0;z-index:90;display:grid;grid-template-columns:repeat(5,1fr);background:var(--surface);border-top:1px solid var(--border);padding-bottom:env(safe-area-inset-bottom)}
+.bnav{position:fixed;left:0;right:0;bottom:0;z-index:90;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;background:var(--surface);border-top:1px solid var(--border);padding-bottom:env(safe-area-inset-bottom)}
 .bnav a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:58px;font-size:.68rem;font-weight:700;color:var(--muted)}
 .bnav a span{font-size:1.28rem;line-height:1}
 .bnav a.active{color:var(--accent)}
@@ -67,6 +68,10 @@ body{padding-bottom:calc(58px + env(safe-area-inset-bottom))}
 .btn-white{background:#fff;color:#2b2b55}
 .btn-tg{background:#229ed9;color:#fff}
 .btn-yt{background:#ff0033;color:#fff}
+.btn-ig{background:linear-gradient(45deg,#f09433,#dc2743,#bc1888);color:#fff}
+.btn-fb{background:#1877f2;color:#fff}
+.btn-wa{background:#25d366;color:#fff}
+.btn-x{background:#111;color:#fff}
 .btn-ghost{background:var(--surface2);color:var(--text)}
 .btn-sm{min-height:40px;padding:.45rem 1rem;font-size:.86rem}
 

@@ -11,21 +11,23 @@ Is website me **koi ad space nahi** hai. Ads ka code aap khud lagaoge (neeche "A
 5. **Zaroori (SEO):** Settings → Environment Variables me `SITE_URL` = `https://aapkadomain.com` daalo (bina last `/` ke) aur Redeploy karo.
    Isse canonical links, sitemap aur social preview sahi domain ke saath banenge.
 
-## 2. Admin page (sirf aap ke liye)
+## 2. Admin page (sirf aap ke liye) – poori website ka control
 Link: `https://aapkadomain.com/admin/`
-Ye page seedha aapke GitHub repo me post save karta hai, aur Vercel 1–2 minute me website update kar deta hai. Alag server ya database nahi chahiye.
+Ye page seedha aapke GitHub repo me save karta hai, aur Vercel 1–2 minute me website update kar deta hai.
 
-**Pehli baar setup:**
-1. GitHub → Settings → Developer settings → Personal access tokens → **Fine-grained tokens** → Generate new token.
-2. Repository access: *Only select repositories* → sirf apna website repo.
-3. Permissions → Repository permissions → **Contents: Read and write**.
-4. Token copy karke `/admin/` page par username, repo name, branch (`main`) aur token bharo → Connect.
+Tabs:
+- **Posts:** naya post, edit, delete, draft, cover image, SEO counter, preview.
+- **Pages:** About, Contact, Privacy, Terms ya apni nayi page. Menu/footer me dikhana, delete karna.
+- **Categories:** nayi category jodo, naam/emoji/colour/SEO title badlo, order badlo, delete karo.
+- **Settings:** website ka naam, logo, site icon, share image, colours, home page ka text, email/phone/address, social links, footer, cookie notice.
+- **Code & Ads:** `<head>` code (Analytics, Search Console, AdSense, Adsterra), body-end code, `ads.txt`.
 
-**Admin me kya kar sakte ho:** naya post, edit, delete, draft, cover image upload (apne aap chhoti/fast ho jati hai), post ke andar image, SEO title/description counter, preview.
-Token sirf aapke browser me save hota hai. Sirf apne personal phone/laptop par login karo, aur kisi ko token mat dena. Admin page search engines se hidden hai (noindex).
+Pages me `{{name}}`, `{{email}}`, `{{phone}}`, `{{social_buttons}}` jaise tokens likh sakte ho; ye Settings se apne aap bhar jaate hain.
+
+Token banana: GitHub → Settings → Developer settings → Fine-grained tokens → sirf apna repo → Contents: Read and write.
 
 ## 3. Ads kaise lagayein
-- **Poori site ke liye (AdSense/Analytics script):** `partials/head-extra.html` me script paste karo. Wo har page ke `<head>` me lag jayegi.
+- **Poori site ke liye (AdSense/Analytics script):** Admin ke **Code & Ads** tab me paste karo (ya `partials/head-extra.html` me).
 - **`ads.txt`:** `static/ads.txt` me AdSense wali line paste karo.
 - **Kisi post ke beech me ad:** admin me post ke HTML content me ad code paste kar do.
 - Auto Ads on karoge to Google khud jagah choose karega.

@@ -1,0 +1,11 @@
+{
+  "title": "Disclaimer",
+  "slug": "disclaimer",
+  "description": "Important information about the content, advice and ads on this website.",
+  "order": 50,
+  "inMenu": false,
+  "inFooter": true,
+  "draft": false,
+  "updated": "2026-12-04",
+  "body": "<p><em>Last updated: {{updated}}</em></p>\n<h2>General information only</h2>\n<p>All content on {{name}} is published for general informational and educational purposes. It is not professional, legal, financial or medical advice. Please consult a qualified professional for decisions that matter.</p>\n<h2>Accuracy</h2>\n<p>We work hard to keep our articles accurate and up to date, but technology, tools and games change quickly. We cannot guarantee that every detail is complete or current, and we are not liable for any loss resulting from reliance on our content.</p>\n<h2>AI-generated results</h2>\n<p>Prompts and tips on this site may produce different results on different AI tools and over time. Always review AI output for errors before you rely on it.</p>\n<h2>Tools and products</h2>\n<p>When we mention a tool, app or game, it is for information only. Features and prices change, so please check the official website before you sign up or buy.</p>\n<h2>Advertising and affiliate links</h2>\n<p>This site shows ads and may, in the future, include affiliate links. If you buy through an affiliate link we may earn a small commission at no extra cost to you. This never influences our honest opinions.</p>\n<h2>Trademarks</h2>\n<p>All product names, logos and brands mentioned are the property of their respective owners and are used for identification only. {{name}} is not affiliated with or endorsed by them.</p>\n<h2>Contact</h2>\n<p>If you believe something on this site is inaccurate or infringes your rights, please email <a href=\"mailto:{{email}}\">{{email}}</a>.</p>"
+}

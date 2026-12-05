@@ -1,0 +1,11 @@
+{
+  "title": "About Us",
+  "slug": "about",
+  "description": "Learn who we are, what we cover and how we create helpful, original content.",
+  "order": 10,
+  "inMenu": true,
+  "inFooter": true,
+  "draft": false,
+  "updated": "2026-12-04",
+  "body": "<p>Welcome to <strong>{{name}}</strong>, a friendly corner of the internet for people who love AI, games and technology. We started this website with one simple idea: useful information should be easy to find, easy to understand and free to read.</p>\n<h2>What we cover</h2>\n{{category_list}}\n<h2>Our mission</h2>\n<p>We want to save you time. Every article is written to give you something practical you can use the same day, whether that is a prompt to copy, a habit to try or a checklist to follow.</p>\n<h2>How we create content</h2>\n<ul>\n<li>We write original articles and test the prompts and tips we share wherever possible.</li>\n<li>We keep facts and opinions separate, and we clearly mark outlooks and analysis.</li>\n<li>We fix mistakes quickly. If you spot an error, please tell us.</li>\n</ul>\n<h2>How the website is funded</h2>\n<p>{{name}} is free to use. We show advertisements to cover hosting and the time it takes to create quality content. Ads never change our opinions or recommendations.</p>\n<h2>Stay connected</h2>\n<p>Join our community: {{social_links}}. Have a question or a topic request? Visit our <a href=\"/contact/\">Contact page</a> or email <a href=\"mailto:{{email}}\">{{email}}</a>.</p>"
+}

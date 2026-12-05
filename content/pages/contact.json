@@ -1,0 +1,11 @@
+{
+  "title": "Contact Us",
+  "slug": "contact",
+  "description": "Questions, feedback or business enquiries? Get in touch with the team.",
+  "order": 20,
+  "inMenu": false,
+  "inFooter": true,
+  "draft": false,
+  "updated": "2026-12-04",
+  "body": "<p>We love hearing from readers. Whether you have feedback, spotted a mistake, want to suggest a topic or discuss a partnership, send us a message and we will reply as soon as we can, usually within 2–3 working days.</p>\n<h2>Contact details</h2>\n{{contact_details}}\n<h2>Send a message</h2>\n<form class=\"form\" id=\"contactForm\" data-to=\"{{email}}\">\n<input type=\"text\" name=\"name\" placeholder=\"Your name\" autocomplete=\"name\" required>\n<input type=\"email\" name=\"email\" placeholder=\"Your email\" autocomplete=\"email\" required>\n<textarea name=\"message\" rows=\"6\" placeholder=\"Your message\" required></textarea>\n<button class=\"btn btn-grad\" type=\"submit\">Send message</button>\n</form>\n<p style=\"font-size:.9rem;color:var(--muted)\">Send dabane par aapka email app khulega, jisme message ready hoga.</p>\n<h2>Follow us</h2>\n{{social_buttons}}"
+}
