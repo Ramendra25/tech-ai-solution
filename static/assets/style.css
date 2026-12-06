@@ -290,3 +290,7 @@ body{padding-bottom:calc(58px + env(safe-area-inset-bottom))}
   .page-hero p{font-size:.98rem}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}@view-transition{navigation:none}}
+/* ad boxes (code admin > Code & Ads se aata hai) */
+.ad-box{margin:1.2rem auto;text-align:center;overflow:hidden;max-width:100%}
+.ad-cap{display:block;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:.3rem}
+.ad-box iframe{max-width:100%}

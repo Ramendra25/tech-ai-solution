@@ -27,51 +27,21 @@
     "text": "Naye prompts, game tips aur tech updates sabse pehle paane ke liye Telegram aur YouTube se jud jao."
   },
   "socials": [
-    {
-      "name": "Telegram",
-      "url": "https://t.me/Tech_AI_Solution"
-    },
-    {
-      "name": "YouTube",
-      "url": "https://www.youtube.com/@Cartoonn-dekho"
-    }
+    { "name": "Telegram", "url": "https://t.me/Tech_AI_Solution" },
+    { "name": "YouTube", "url": "https://www.youtube.com/@Cartoonn-dekho" }
   ],
   "categories": [
-    {
-      "key": "prompt",
-      "name": "Prompt",
-      "emoji": "✨",
-      "c1": "#8b5cf6",
-      "c2": "#6366f1",
+    { "key": "prompt", "name": "Prompt", "emoji": "✨", "c1": "#8b5cf6", "c2": "#6366f1",
       "title": "Free AI Prompts for ChatGPT & Images",
-      "desc": "Copy-paste AI prompts for study, work, content creation and image generation, plus guides that teach you to write better prompts."
-    },
-    {
-      "key": "news",
-      "name": "News",
-      "emoji": "📰",
-      "c1": "#0891b2",
-      "c2": "#3b82f6",
-      "title": "Tech, AI & Gaming News Explained",
-      "desc": "Clear tech, AI and gaming news explainers that help you understand what matters, without the hype."
-    },
-    {
-      "key": "game",
-      "name": "Game",
-      "emoji": "🎮",
-      "c1": "#f43f5e",
-      "c2": "#fb923c",
+      "desc": "Copy-paste AI prompts for study, work, content creation and image generation, plus guides that teach you to write better prompts." },
+    { "key": "game", "name": "Game", "emoji": "🎮", "c1": "#f43f5e", "c2": "#fb923c",
       "title": "Game Tips, Guides & Free Game Picks",
-      "desc": "Gaming tips, beginner guides, free game picks and smart buying advice for mobile, PC and console players."
-    },
-    {
-      "key": "tools",
-      "name": "Tools",
-      "emoji": "🧰",
-      "c1": "#059669",
-      "c2": "#0d9488",
+      "desc": "Gaming tips, beginner guides, free game picks and smart buying advice for mobile, PC and console players." },
+    { "key": "news", "name": "News", "emoji": "📰", "c1": "#0891b2", "c2": "#3b82f6",
+      "title": "Tech, AI & Gaming News Explained",
+      "desc": "Clear tech, AI and gaming news explainers that help you understand what matters, without the hype." },
+    { "key": "tools", "name": "Tools", "emoji": "🧰", "c1": "#059669", "c2": "#0d9488",
       "title": "Best AI & Online Tools Guides",
-      "desc": "Honest guides to useful AI and online tools that save time, with simple checklists to pick the right one for you."
-    }
+      "desc": "Honest guides to useful AI and online tools that save time, with simple checklists to pick the right one for you." }
   ]
 }

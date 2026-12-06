@@ -516,7 +516,10 @@
   /* ================= CODE & ADS ================= */
   var CODE_FILES = [['c_head', 'partials/head-extra.html', '<head> code', 'Google Analytics, Search Console verification, AdSense script, Adsterra script yahan. Har page ke <head> me lagta hai.'],
     ['c_body', 'partials/body-end.html', 'Body ke end ka code', 'Jo scripts </body> se pehle chahiye (jaise Adsterra Social Bar / Popunder, chat widget).'],
-    ['c_ads', 'static/ads.txt', 'ads.txt', 'AdSense / Adsterra jo line de wo yahan paste karo. Har line alag.']];
+    ['c_side', 'partials/ad-sidebar.html', 'Sidebar ad (har page ke sidebar me, sabse upar)', 'Banner (jaise 300x250) yahan paste karo. Khali = ad nahi.'],
+    ['c_mid', 'partials/ad-post-middle.html', 'Post ke beech me ad (har post me 2nd paragraph ke baad)', 'In-article ad. Chhote post (5 paragraph se kam) me nahi dikhta. Khali = ad nahi.'],
+    ['c_bot', 'partials/ad-post-bottom.html', 'Post ke neeche ad (share buttons ke baad)', 'Native Banner yahan achha lagta hai. Khali = ad nahi.'],
+    ['c_ads', 'static/ads.txt', 'ads.txt', 'AdSense jo line de wo yahan paste karo. Har line alag.']];
   var codeOrig = {};
   function viewCode() {
     tab = 'code';

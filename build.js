@@ -138,6 +138,16 @@ const PAGES = loadPages();
 const byCat = k => POSTS.filter(p => p.category === k);
 const HEAD_EXTRA = stripComments(readOpt('partials/head-extra.html'));
 const BODY_END = stripComments(readOpt('partials/body-end.html'));
+const AD_SIDEBAR = stripComments(readOpt('partials/ad-sidebar.html'));
+const AD_MIDDLE = stripComments(readOpt('partials/ad-post-middle.html'));
+const AD_BOTTOM = stripComments(readOpt('partials/ad-post-bottom.html'));
+const adBox = (code, cls) => (code ? `<div class="ad-box ${cls}"><span class="ad-cap">Advertisement</span>${code}</div>` : '');
+function withMiddleAd(body) {
+  if (!AD_MIDDLE) return body;
+  const parts = body.split('</p>');
+  if (parts.length < 5) return body;
+  return parts.slice(0, 2).join('</p>') + '</p>' + adBox(AD_MIDDLE, 'ad-mid') + parts.slice(2).join('</p>');
+}
 const THEME_CSS = `<style>:root{--accent:${cfg.accent};--accent2:${cfg.accent2}}${CAT_LIST.map(c => `.c-${c.key}{--c1:${c.c1};--c2:${c.c2}}`).join('')}</style>`;
 
 /* ------------------------------------------------------------ components */
@@ -168,6 +178,7 @@ function sidebar() {
   const cats = CAT_LIST.map(c => `<li><a class="c-${c.key}" href="/${c.key}/"><span>${c.emoji} ${esc(c.name)}</span><small>${byCat(c.key).length} posts</small></a></li>`).join('');
   const latest = POSTS.slice(0, 4).map(p => `<li><a class="c-${p.category}" href="${p.url}"><span class="thumb">${p.emoji}</span><span><strong>${esc(p.title)}</strong><small>${fmtDate(p.date)}</small></span></a></li>`).join('');
   return `<aside class="sidebar" aria-label="Sidebar">
+${adBox(AD_SIDEBAR, 'ad-side')}
 ${cats ? `<div class="widget"><h4>Categories</h4><ul class="cat-list">${cats}</ul></div>` : ''}
 ${latest ? `<div class="widget"><h4>Latest posts</h4><ul class="mini">${latest}</ul></div>` : ''}
 ${socials.length ? ctaBox() : ''}
@@ -352,10 +363,11 @@ for (const p of POSTS) {
 <h1>${esc(p.title)}</h1>
 <div class="meta"><span>✍️ ${esc(cfg.author)}</span><span><time datetime="${p.date}">${fmtDate(p.date)}</time></span><span>${p.mins} min read</span></div>
 ${cover}
-<div class="prose">${p.body}</div>
+<div class="prose">${withMiddleAd(p.body)}</div>
 ${p.tags.length ? `<div class="tags">${p.tags.map(t => `<span>#${esc(t)}</span>`).join('')}</div>` : ''}
 ${share}
 </article>
+${adBox(AD_BOTTOM, 'ad-bottom')}
 ${socials.length ? ctaWide() : ''}
 ${related.length ? `<section class="related"><div class="sec-head"><h2>You may also like</h2></div><div class="grid">${related.map(x => card(x)).join('')}</div></section>` : ''}
 </div>${sidebar()}</div></div>`;
